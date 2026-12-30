@@ -1,16 +1,16 @@
-import React from 'react'
-import "./Card.css"
+import React from "react";
+import "./Card.css";
+import { Link } from "react-router-dom";
 
-
-const Card = ({title,image}) => {
+const Card = ({ title, image, link }) => {
   return (
-    <div className='card'>
+    <Link className="card" to={link}>
       <h1>{title}</h1>
       <div className="hovercard">
         <img src={image} alt="" />
       </div>
-    </div>
-  )
-}
+    </Link>
+  );
+};
 
-export default Card
+export default Card;
